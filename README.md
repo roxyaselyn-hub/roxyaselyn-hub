@@ -1,16 +1,15 @@
-## Hi there 👋
+# Muhammad Zildan
 
-<!--
-**roxyaselyn-hub/roxyaselyn-hub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Indonesian builder of AI-agent tools for crypto and DeFi. I package the models my agents actually run — token launch research, on-chain data analysis, airdrop farming plans — as skills any AI agent can use.
 
-Here are some ideas to get you started:
+Creator of **Token Radar**, built for make.fun's token launch radar bounty.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I build
+
+- AI-agent tools and skills for crypto / DeFi research
+- Token launch monitoring and on-chain data analysis
+- Bounty entries and small products shipped fast
+
+## Contact
+
+- Email: mhmmdzildan03@gmail.com
